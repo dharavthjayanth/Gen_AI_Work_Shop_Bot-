@@ -8,9 +8,9 @@ import google.generativeai as genai
 # 1) HARDCODED API KEY
 #    (rotate/change before sharing; don't commit to public repos)
 # -----------------------------
-GEMINI_API_KEY = "Your Api Key"
-if not GEMINI_API_KEY or GEMINI_API_KEY == "YOUR_GEMINI_API_KEY_HERE":
-    raise RuntimeError("Put your real Gemini API key in GEMINI_API_KEY.")
+GEMINI_API_KEY = "Your API Key Here"
+if not GEMINI_API_KEY :
+     raise RuntimeError("Put your real Gemini API key in GEMINI_API_KEY.")
 
 # Model (fast & affordable)
 MODEL_NAME = "gemini-2.5-flash-lite"
